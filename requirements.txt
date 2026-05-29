@@ -1,0 +1,22 @@
+# PyTorch with CUDA 12.8 (RTX 5060 Ti Blackwell / driver CUDA 13.0)
+--index-url https://download.pytorch.org/whl/cu128
+torch
+torchvision
+torchaudio
+
+# Medical imaging
+nibabel
+SimpleITK
+
+# Scientific computing
+numpy
+scipy
+scikit-image
+
+# Data & visualization
+pandas
+matplotlib
+seaborn
+
+# Utilities
+tqdm
